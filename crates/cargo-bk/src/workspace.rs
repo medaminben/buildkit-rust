@@ -124,7 +124,8 @@ impl Workspace {
                 .get("system-deps")
                 .and_then(|d| d.get("apt"))
                 .and_then(Item::as_array)
-                .map_or_default(strings),
+                .map(strings)
+                .unwrap_or_default(),
         })
     }
 
