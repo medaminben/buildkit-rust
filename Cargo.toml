@@ -5,6 +5,8 @@ exclude = ["tests/fixtures"]
 
 [workspace.package]
 edition = "2024"
+# Products pin this Rust (Bowlingbox_R for Yocto); clippy then only suggests APIs it has.
+rust-version = "1.92"
 license = "MIT"
 repository = "https://github.com/medaminben/buildkit-rust"
 
